@@ -22,11 +22,19 @@ declared input/output contracts, zod-validated structured outputs with truncatio
 retrieval grounding, retry with exponential backoff + jitter, an eval suite, and per-call cost and
 latency traces. Secret-scanning gate in CI. **[Live Allure report →](https://sashakobtsev21-stack.github.io/mynewplaywrightproject/)**
 
+**[QA portfolio — test documentation](https://github.com/sashakobtsev21-stack/qa-portfolio)** — strategy · plan · cases · checklists
+Test strategy, a feature test plan, 24 test cases each traced to the design technique that produced
+it, checklists, and applied test-design techniques — written against a live public system rather than
+an invented one, so every claim can be re-run. Includes **five real defects found while writing it**,
+three of them High: an endpoint that hangs instead of validating, bookings accepted with check-in
+dates in the past, and bookings accepted for rooms that do not exist.
+
 **[Tour search comparison](https://github.com/sashakobtsev21-stack/sletatandtourvisor_search)** — Python · Playwright (async) · FastAPI · React
 One set of search parameters, five booking platforms queried in parallel through headless browsers,
 results normalised and compared. Multi-user access with tariffs, multi-search across directions,
 URL verification and a health-check gate that blocks a run when a platform's form structure breaks.
-**470+ automated tests** (412 pytest + 62 vitest).
+**474 automated tests** (412 pytest + 62 vitest, measured on a clean checkout) plus a
+**658-case live test catalog** run from the admin dashboard.
 
 **[Towerpolis](https://github.com/sashakobtsev21-stack/Towerpolis)** — Unity 6.3 · C#
 A 3D physics tower-stacker whose scoring, grading and economy live in a **Unity-free core library**, so
